@@ -46,8 +46,8 @@ jobs:
 
       - name: Update VPS repository
         env:
-          VPS_IP: 31.207.37.205
-          VPS_USER: root
+          VPS_IP: <IP DU VPS>
+          VPS_USER: <USERNAME>
         run: |
           ssh -i private_key -o StrictHostKeyChecking=no $VPS_USER@$VPS_IP "cd /var/www/mern-tutorial && git pull"
 
