@@ -1,3 +1,4 @@
+`
 name: CI/CD Pipeline
 
 on:
@@ -57,3 +58,4 @@ jobs:
           VPS_USER: <USERNAME>
         run: |
           ssh -i private_key -o StrictHostKeyChecking=no $VPS_USER@$VPS_IP "cd /var/www/mern-tutorial && npm ci && cd frontend && npm ci && npm run build && cd .. && pm2 restart backend/server.js || pm2 start backend/server.js --name mern-tutorial"
+`
